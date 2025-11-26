@@ -1,0 +1,55 @@
+.hero{
+    padding:130px 0 80px;
+    position:relative;
+    overflow:hidden;
+    background-image:
+      radial-gradient(closest-side at 10% 20%, rgba(170,50,80,0.12), transparent 30%),
+      radial-gradient(closest-side at 80% 60%, rgba(0,120,160,0.06), transparent 30%);
+  }
+  .hero-inner
+  {text-align:center;
+    padding:40px 20px
+  }
+  .eyebrow
+  {color:$accent;
+    font-weight:700;
+    letter-spacing:1px;
+    margin-bottom:18px
+  }
+  .hero-title
+  {
+    font-size:48px;
+    line-height:1.05;
+    margin:0 0 12px;
+    color:#fff
+  }
+  .hero-sub
+  {
+    max-width:760px;
+    margin:0 auto 22px;
+    color:$muted
+  }
+  .btn-cta{
+    padding:12px 28px;
+    border-radius:12px;
+    background:$accent;
+    color:#fff;
+    font-weight:700;
+  }
+  .partners
+  {
+    display:flex;
+    gap:14px;justify-content:center;
+    margin-top:36px
+  }
+  .partner{
+    width:46px;height:46px;
+    background:rgba(255,255,255,0.03);
+    border-radius:10px;
+    display:flex;align-items:center;justify-content:center;
+  }
+  
+  @media(max-width:900px){
+    .hero-title{font-size:32px}
+  }
+  

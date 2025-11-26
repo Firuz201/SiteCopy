@@ -1,0 +1,23 @@
+.card{
+    background:$panel;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 4px 20px rgba(0,0,0,0.6);
+  }
+  .card-media{
+    height:210px;
+    background:linear-gradient(180deg,#111 0%, #222 100%);
+  }
+  .card-body{padding:12px}
+  .avatars img{
+    width:28px;height:28px;border-radius:50%;
+    border:2px solid rgba(0,0,0,0.3);
+    margin-right:-8px;
+  }
+  .card-title{margin:8px 0 4px;font-size:16px}
+  .card-meta{color:$muted;font-size:13px;margin-bottom:8px}
+  .card-footer{
+    display:flex;justify-content:space-between;align-items:center;
+    color:$accent;font-weight:700;
+  }
+  

@@ -1,0 +1,17 @@
+.page-main
+{
+  padding:40px 20px
+}
+.section-title
+{
+  font-size:28px;
+  margin:10px 0 20px;
+  color:#fff
+}
+
+.cards-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:20px;
+  list-style:none;padding:0;margin:0;
+}
